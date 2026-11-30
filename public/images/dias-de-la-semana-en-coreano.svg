@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#eff6ff"/>
+  <g font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" text-anchor="middle">
+    <g font-size="40" font-weight="700" fill="#1d4ed8" opacity=".15">
+      <text x="160" y="80">月 火 水</text><text x="1040" y="80">木 金 土 日</text>
+      <text x="180" y="600">불금</text><text x="1020" y="600">주말</text>
+    </g>
+    <g fill="#ffffff" stroke="#bfdbfe" stroke-width="3">
+      <rect x="45" y="150" width="150" height="230" rx="18"/>
+      <rect x="203" y="150" width="150" height="230" rx="18"/>
+      <rect x="361" y="150" width="150" height="230" rx="18"/>
+      <rect x="519" y="150" width="150" height="230" rx="18"/>
+      <rect x="677" y="150" width="150" height="230" rx="18"/>
+      <rect x="835" y="150" width="150" height="230" rx="18" fill="#dbeafe"/>
+      <rect x="993" y="150" width="150" height="230" rx="18" fill="#fee2e2" stroke="#fecaca"/>
+    </g>
+    <g font-size="76" font-weight="700" fill="#1e3a8a">
+      <text x="120" y="255">월</text><text x="278" y="255">화</text><text x="436" y="255">수</text>
+      <text x="594" y="255">목</text><text x="752" y="255">금</text><text x="910" y="255">토</text>
+      <text x="1068" y="255" fill="#b91c1c">일</text>
+    </g>
+    <g font-size="30" font-weight="500" fill="#2563eb">
+      <text x="120" y="305">luna</text><text x="278" y="305">fuego</text><text x="436" y="305">agua</text>
+      <text x="594" y="305">madera</text><text x="752" y="305">metal</text><text x="910" y="305">tierra</text>
+      <text x="1068" y="305" fill="#dc2626">sol</text>
+    </g>
+    <g font-size="26" fill="#1e40af">
+      <text x="120" y="350">lunes</text><text x="278" y="350">martes</text><text x="436" y="350">miércoles</text>
+      <text x="594" y="350">jueves</text><text x="752" y="350">viernes</text><text x="910" y="350">sábado</text>
+      <text x="1068" y="350" fill="#b91c1c">domingo</text>
+    </g>
+    <text x="600" y="480" font-size="52" font-weight="700" fill="#1e3a8a">Días de la semana en coreano: 요일</text>
+    <text x="600" y="530" font-size="30" font-weight="500" fill="#2563eb">오늘 무슨 요일이에요? · ¿Qué día es hoy?</text>
+  </g>
+</svg>
