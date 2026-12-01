@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#fff7ed"/>
+  <g font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" text-anchor="middle">
+    <g font-size="44" font-weight="700" fill="#c2410c" opacity=".18">
+      <text x="180" y="95">예쁜 꽃</text><text x="1020" y="95">매운 라면</text>
+      <text x="200" y="585">긴 머리</text><text x="1000" y="585">빨간 사과</text>
+    </g>
+    <g font-size="52" font-weight="500" fill="#9a3412">
+      <text x="340" y="170">크다</text><text x="860" y="170">맛있다</text>
+    </g>
+    <g font-size="40" fill="#f97316">
+      <text x="340" y="235">↓</text><text x="860" y="235">↓</text>
+    </g>
+    <g font-size="72" font-weight="700" fill="#7c2d12">
+      <text x="340" y="330">큰 가방</text><text x="860" y="330">맛있는 음식</text>
+    </g>
+    <g font-size="30" font-weight="500" fill="#c2410c">
+      <text x="340" y="390">keun gabang · a big bag</text><text x="860" y="390">masinneun eumsik · tasty food</text>
+    </g>
+    <line x1="600" y1="140" x2="600" y2="410" stroke="#fed7aa" stroke-width="3"/>
+    <text x="600" y="495" font-size="48" font-weight="700" fill="#7c2d12">Korean adjectives: -(으)ㄴ + noun</text>
+  </g>
+</svg>
