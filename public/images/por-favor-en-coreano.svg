@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#fff7ed"/>
+  <g font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" text-anchor="middle">
+    <g font-size="44" font-weight="700" fill="#c2410c" opacity=".16">
+      <text x="190" y="95">이거 주세요</text><text x="1010" y="95">도와주세요</text>
+      <text x="200" y="590">가지 마세요</text><text x="1000" y="590">좀 주세요</text>
+    </g>
+    <g font-size="52" font-weight="500" fill="#9a3412">
+      <text x="340" y="185">물</text><text x="860" y="185">기다리다</text>
+    </g>
+    <g font-size="28" font-weight="500" fill="#ea580c">
+      <text x="340" y="225">agua</text><text x="860" y="225">esperar</text>
+    </g>
+    <g font-size="40" fill="#f97316">
+      <text x="340" y="275">↓</text><text x="860" y="275">↓</text>
+    </g>
+    <g font-size="68" font-weight="700" fill="#7c2d12">
+      <text x="340" y="360">물 주세요</text><text x="860" y="360">기다려 주세요</text>
+    </g>
+    <g font-size="30" font-weight="500" fill="#ea580c">
+      <text x="340" y="410">mul juseyo · agua, por favor</text><text x="860" y="410">gidaryeo juseyo · espere, por favor</text>
+    </g>
+    <line x1="600" y1="150" x2="600" y2="430" stroke="#fed7aa" stroke-width="3"/>
+    <text x="600" y="510" font-size="48" font-weight="700" fill="#7c2d12">"Por favor" en coreano: 주세요</text>
+  </g>
+</svg>
