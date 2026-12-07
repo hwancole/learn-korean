@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <g font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" text-anchor="middle">
+    <text x="600" y="110" font-size="58" font-weight="700" fill="#1e293b">Korean irregular verbs</text>
+    <text x="600" y="160" font-size="30" fill="#475569">Five groups, one rule: the stem changes before vowel endings</text>
+    <rect x="60" y="215" width="200" height="300" rx="24" fill="#bfdbfe"/>
+    <text x="160" y="275" font-size="40" font-weight="700" fill="#1e3a8a">ㅂ</text>
+    <text x="160" y="355" font-size="44" font-weight="500" fill="#334155">덥다</text>
+    <text x="160" y="405" font-size="30" fill="#64748b">↓</text>
+    <text x="160" y="465" font-size="44" font-weight="700" fill="#1e3a8a">더워요</text>
+    <rect x="285" y="215" width="200" height="300" rx="24" fill="#fde68a"/>
+    <text x="385" y="275" font-size="40" font-weight="700" fill="#78350f">ㄷ</text>
+    <text x="385" y="355" font-size="44" font-weight="500" fill="#334155">듣다</text>
+    <text x="385" y="405" font-size="30" fill="#64748b">↓</text>
+    <text x="385" y="465" font-size="44" font-weight="700" fill="#78350f">들어요</text>
+    <rect x="510" y="215" width="200" height="300" rx="24" fill="#bbf7d0"/>
+    <text x="610" y="275" font-size="40" font-weight="700" fill="#14532d">ㅅ</text>
+    <text x="610" y="355" font-size="44" font-weight="500" fill="#334155">낫다</text>
+    <text x="610" y="405" font-size="30" fill="#64748b">↓</text>
+    <text x="610" y="465" font-size="44" font-weight="700" fill="#14532d">나아요</text>
+    <rect x="735" y="215" width="200" height="300" rx="24" fill="#fbcfe8"/>
+    <text x="835" y="275" font-size="40" font-weight="700" fill="#831843">르</text>
+    <text x="835" y="355" font-size="44" font-weight="500" fill="#334155">모르다</text>
+    <text x="835" y="405" font-size="30" fill="#64748b">↓</text>
+    <text x="835" y="465" font-size="44" font-weight="700" fill="#831843">몰라요</text>
+    <rect x="960" y="215" width="200" height="300" rx="24" fill="#ddd6fe"/>
+    <text x="1060" y="275" font-size="40" font-weight="700" fill="#4c1d95">ㅎ</text>
+    <text x="1060" y="355" font-size="44" font-weight="500" fill="#334155">빨갛다</text>
+    <text x="1060" y="405" font-size="30" fill="#64748b">↓</text>
+    <text x="1060" y="465" font-size="44" font-weight="700" fill="#4c1d95">빨개요</text>
+    <text x="600" y="585" font-size="30" fill="#475569">고맙습니다 · 고마워요</text>
+  </g>
+</svg>
