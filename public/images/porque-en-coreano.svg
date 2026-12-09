@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#eff6ff"/>
+  <g font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" text-anchor="middle">
+    <g font-size="40" font-weight="700" fill="#1d4ed8" opacity=".14">
+      <text x="190" y="80">그래서</text><text x="1010" y="80">왜요?</text>
+      <text x="200" y="600">덕분에</text><text x="1000" y="600">왜냐하면</text>
+    </g>
+    <g fill="#ffffff" stroke="#bfdbfe" stroke-width="3">
+      <rect x="70" y="130" width="330" height="290" rx="24"/>
+      <rect x="435" y="130" width="330" height="290" rx="24"/>
+      <rect x="800" y="130" width="330" height="290" rx="24"/>
+    </g>
+    <g font-size="58" font-weight="700" fill="#1e3a8a">
+      <text x="235" y="225">-아서/어서</text><text x="600" y="225">-(으)니까</text><text x="965" y="225">때문에</text>
+    </g>
+    <g font-size="28" font-weight="500" fill="#2563eb">
+      <text x="235" y="270">porque, así que</text><text x="600" y="270">como, ya que</text><text x="965" y="270">por, a causa de</text>
+    </g>
+    <g font-size="34" font-weight="700" fill="#1e40af">
+      <text x="235" y="345">늦어서 미안해요</text><text x="600" y="345">추우니까 들어가요</text><text x="965" y="345">비 때문에</text>
+    </g>
+    <g font-size="22" fill="#3b82f6">
+      <text x="235" y="385">perdona por llegar tarde</text><text x="600" y="385">como hace frío, entremos</text><text x="965" y="385">por la lluvia</text>
+    </g>
+    <text x="600" y="515" font-size="50" font-weight="700" fill="#1e3a8a">"Porque" en coreano</text>
+  </g>
+</svg>
