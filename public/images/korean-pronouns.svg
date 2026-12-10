@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#eef2ff"/>
+  <g font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" text-anchor="middle">
+    <g font-size="30" font-weight="700" fill="#3730a3" opacity=".15">
+      <text x="170" y="70">제가</text><text x="600" y="70">저희</text><text x="1030" y="70">여러분</text>
+      <text x="170" y="600">내가</text><text x="600" y="600">그분</text><text x="1030" y="600">민수 씨</text>
+    </g>
+    <g font-weight="700">
+      <rect x="90" y="120" width="230" height="230" rx="28" fill="#4338ca"/>
+      <text x="205" y="270" font-size="130" fill="#ffffff">저</text>
+      <text x="205" y="395" font-size="30" fill="#3730a3">jeo · I (polite)</text>
+      <rect x="360" y="120" width="230" height="230" rx="28" fill="#6366f1"/>
+      <text x="475" y="270" font-size="130" fill="#ffffff">나</text>
+      <text x="475" y="395" font-size="30" fill="#3730a3">na · I (casual)</text>
+      <rect x="630" y="120" width="230" height="230" rx="28" fill="#818cf8"/>
+      <text x="745" y="268" font-size="96" fill="#ffffff">우리</text>
+      <text x="745" y="395" font-size="30" fill="#3730a3">uri · we</text>
+      <rect x="900" y="120" width="230" height="230" rx="28" fill="#a5b4fc"/>
+      <text x="1015" y="270" font-size="130" fill="#ffffff">너</text>
+      <text x="1015" y="395" font-size="30" fill="#3730a3">neo · you (casual)</text>
+    </g>
+    <text x="600" y="500" font-size="54" font-weight="700" fill="#312e81">Korean Pronouns: I, You, We</text>
+  </g>
+</svg>
