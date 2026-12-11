@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#ecfdf5"/>
+  <g font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" text-anchor="middle">
+    <g font-size="30" font-weight="700" fill="#065f46" opacity=".15">
+      <text x="170" y="70">사는 친구</text><text x="600" y="70">어제 본 영화</text><text x="1030" y="70">할 일</text>
+      <text x="170" y="600">만든 김치</text><text x="600" y="600">좋아하는 노래</text><text x="1030" y="600">읽을 책</text>
+    </g>
+    <g font-weight="700">
+      <rect x="120" y="120" width="290" height="230" rx="28" fill="#047857"/>
+      <text x="265" y="268" font-size="104" fill="#ffffff">먹는</text>
+      <text x="265" y="395" font-size="30" fill="#065f46">-는 · present</text>
+      <rect x="455" y="120" width="290" height="230" rx="28" fill="#10b981"/>
+      <text x="600" y="268" font-size="104" fill="#ffffff">먹은</text>
+      <text x="600" y="395" font-size="30" fill="#065f46">-(으)ㄴ · past</text>
+      <rect x="790" y="120" width="290" height="230" rx="28" fill="#6ee7b7"/>
+      <text x="935" y="268" font-size="104" fill="#ffffff">먹을</text>
+      <text x="935" y="395" font-size="30" fill="#065f46">-(으)ㄹ · future</text>
+    </g>
+    <text x="600" y="500" font-size="46" font-weight="700" fill="#064e3b">Korean Noun Modifiers: -는, -(으)ㄴ, -(으)ㄹ</text>
+  </g>
+</svg>
