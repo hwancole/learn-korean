@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#eff6ff"/>
+  <g font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" text-anchor="middle">
+        <rect x="60" y="60" width="165" height="165" rx="18" fill="#ffffff" stroke="#bfdbfe" stroke-width="3"/>
+    <text x="142" y="122" font-size="46" font-weight="700" fill="#1e3a8a">1월</text>
+    <text x="142" y="168" font-size="32" font-weight="500" fill="#2563eb">일월</text>
+    <text x="142" y="205" font-size="24" fill="#1e40af">enero</text>
+    <rect x="245" y="60" width="165" height="165" rx="18" fill="#ffffff" stroke="#bfdbfe" stroke-width="3"/>
+    <text x="327" y="122" font-size="46" font-weight="700" fill="#1e3a8a">2월</text>
+    <text x="327" y="168" font-size="32" font-weight="500" fill="#2563eb">이월</text>
+    <text x="327" y="205" font-size="24" fill="#1e40af">febrero</text>
+    <rect x="430" y="60" width="165" height="165" rx="18" fill="#ffffff" stroke="#bfdbfe" stroke-width="3"/>
+    <text x="512" y="122" font-size="46" font-weight="700" fill="#1e3a8a">3월</text>
+    <text x="512" y="168" font-size="32" font-weight="500" fill="#2563eb">삼월</text>
+    <text x="512" y="205" font-size="24" fill="#1e40af">marzo</text>
+    <rect x="615" y="60" width="165" height="165" rx="18" fill="#ffffff" stroke="#bfdbfe" stroke-width="3"/>
+    <text x="697" y="122" font-size="46" font-weight="700" fill="#1e3a8a">4월</text>
+    <text x="697" y="168" font-size="32" font-weight="500" fill="#2563eb">사월</text>
+    <text x="697" y="205" font-size="24" fill="#1e40af">abril</text>
+    <rect x="800" y="60" width="165" height="165" rx="18" fill="#ffffff" stroke="#bfdbfe" stroke-width="3"/>
+    <text x="882" y="122" font-size="46" font-weight="700" fill="#1e3a8a">5월</text>
+    <text x="882" y="168" font-size="32" font-weight="500" fill="#2563eb">오월</text>
+    <text x="882" y="205" font-size="24" fill="#1e40af">mayo</text>
+    <rect x="985" y="60" width="165" height="165" rx="18" fill="#fef3c7" stroke="#fcd34d" stroke-width="3"/>
+    <text x="1067" y="122" font-size="46" font-weight="700" fill="#b45309">6월</text>
+    <text x="1067" y="168" font-size="32" font-weight="500" fill="#2563eb">유월</text>
+    <text x="1067" y="205" font-size="24" fill="#1e40af">junio</text>
+    <rect x="60" y="245" width="165" height="165" rx="18" fill="#ffffff" stroke="#bfdbfe" stroke-width="3"/>
+    <text x="142" y="307" font-size="46" font-weight="700" fill="#1e3a8a">7월</text>
+    <text x="142" y="353" font-size="32" font-weight="500" fill="#2563eb">칠월</text>
+    <text x="142" y="390" font-size="24" fill="#1e40af">julio</text>
+    <rect x="245" y="245" width="165" height="165" rx="18" fill="#ffffff" stroke="#bfdbfe" stroke-width="3"/>
+    <text x="327" y="307" font-size="46" font-weight="700" fill="#1e3a8a">8월</text>
+    <text x="327" y="353" font-size="32" font-weight="500" fill="#2563eb">팔월</text>
+    <text x="327" y="390" font-size="24" fill="#1e40af">agosto</text>
+    <rect x="430" y="245" width="165" height="165" rx="18" fill="#ffffff" stroke="#bfdbfe" stroke-width="3"/>
+    <text x="512" y="307" font-size="46" font-weight="700" fill="#1e3a8a">9월</text>
+    <text x="512" y="353" font-size="32" font-weight="500" fill="#2563eb">구월</text>
+    <text x="512" y="390" font-size="24" fill="#1e40af">septiembre</text>
+    <rect x="615" y="245" width="165" height="165" rx="18" fill="#fef3c7" stroke="#fcd34d" stroke-width="3"/>
+    <text x="697" y="307" font-size="46" font-weight="700" fill="#b45309">10월</text>
+    <text x="697" y="353" font-size="32" font-weight="500" fill="#2563eb">시월</text>
+    <text x="697" y="390" font-size="24" fill="#1e40af">octubre</text>
+    <rect x="800" y="245" width="165" height="165" rx="18" fill="#ffffff" stroke="#bfdbfe" stroke-width="3"/>
+    <text x="882" y="307" font-size="46" font-weight="700" fill="#1e3a8a">11월</text>
+    <text x="882" y="353" font-size="32" font-weight="500" fill="#2563eb">십일월</text>
+    <text x="882" y="390" font-size="24" fill="#1e40af">noviembre</text>
+    <rect x="985" y="245" width="165" height="165" rx="18" fill="#ffffff" stroke="#bfdbfe" stroke-width="3"/>
+    <text x="1067" y="307" font-size="46" font-weight="700" fill="#1e3a8a">12월</text>
+    <text x="1067" y="353" font-size="32" font-weight="500" fill="#2563eb">십이월</text>
+    <text x="1067" y="390" font-size="24" fill="#1e40af">diciembre</text>
+    <text x="600" y="490" font-size="52" font-weight="700" fill="#1e3a8a">Los meses en coreano: 월</text>
+    <text x="600" y="545" font-size="30" font-weight="500" fill="#2563eb">오늘 몇 월 며칠이에요? · ¿Qué fecha es hoy?</text>
+  </g>
+</svg>
