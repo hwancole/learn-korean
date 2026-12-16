@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <g font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" text-anchor="middle">
+    <circle cx="600" cy="290" r="125" fill="#bfdbfe" stroke="#1e3a8a" stroke-width="5"/>
+    <text x="600" y="318" font-size="76" font-weight="700" fill="#1e3a8a">(으)로</text>
+    <g stroke="#64748b" stroke-width="5" stroke-linecap="round" fill="none">
+      <line x1="500" y1="215" x2="400" y2="165"/>
+      <line x1="700" y1="215" x2="800" y2="165"/>
+      <line x1="500" y1="365" x2="400" y2="415"/>
+      <line x1="700" y1="365" x2="800" y2="415"/>
+    </g>
+    <rect x="80" y="80" width="330" height="120" rx="22" fill="#bbf7d0"/>
+    <text x="245" y="138" font-size="46" font-weight="700" fill="#14532d">지하철로</text>
+    <text x="245" y="180" font-size="28" fill="#14532d">by subway</text>
+    <rect x="790" y="80" width="330" height="120" rx="22" fill="#fde68a"/>
+    <text x="955" y="138" font-size="46" font-weight="700" fill="#78350f">오른쪽으로</text>
+    <text x="955" y="180" font-size="28" fill="#78350f">to the right</text>
+    <rect x="80" y="380" width="330" height="120" rx="22" fill="#fbcfe8"/>
+    <text x="245" y="438" font-size="46" font-weight="700" fill="#831843">한국어로</text>
+    <text x="245" y="480" font-size="28" fill="#831843">in Korean</text>
+    <rect x="790" y="380" width="330" height="120" rx="22" fill="#ddd6fe"/>
+    <text x="955" y="438" font-size="46" font-weight="700" fill="#4c1d95">이걸로</text>
+    <text x="955" y="480" font-size="28" fill="#4c1d95">I'll take this one</text>
+    <text x="600" y="585" font-size="34" font-weight="700" fill="#475569">by · with · toward · into · the Korean particle (으)로</text>
+  </g>
+</svg>
