@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <g font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" text-anchor="middle">
+    <text x="600" y="92" font-size="46" font-weight="700" fill="#1e293b">Written → Spoken</text>
+    <g stroke="#64748b" stroke-width="5" stroke-linecap="round" fill="none">
+      <line x1="395" y1="192" x2="465" y2="192"/><polyline points="450,180 465,192 450,204"/>
+      <line x1="395" y1="312" x2="465" y2="312"/><polyline points="450,300 465,312 450,324"/>
+      <line x1="395" y1="432" x2="465" y2="432"/><polyline points="450,420 465,432 450,444"/>
+      <line x1="395" y1="552" x2="465" y2="552"/><polyline points="450,540 465,552 450,564"/>
+    </g>
+    <g font-size="54" font-weight="700">
+      <rect x="90" y="140" width="290" height="104" rx="20" fill="#e2e8f0"/>
+      <text x="235" y="209" font-size="46" fill="#334155">감사합니다</text>
+      <rect x="480" y="140" width="290" height="104" rx="20" fill="#bfdbfe"/>
+      <text x="625" y="209" font-size="46" fill="#1e3a8a">감사함니다</text>
+      <rect x="90" y="260" width="290" height="104" rx="20" fill="#e2e8f0"/>
+      <text x="235" y="331" fill="#334155">한국어</text>
+      <rect x="480" y="260" width="290" height="104" rx="20" fill="#bbf7d0"/>
+      <text x="625" y="331" fill="#14532d">한구거</text>
+      <rect x="90" y="380" width="290" height="104" rx="20" fill="#e2e8f0"/>
+      <text x="235" y="451" fill="#334155">같이</text>
+      <rect x="480" y="380" width="290" height="104" rx="20" fill="#fde68a"/>
+      <text x="625" y="451" fill="#78350f">가치</text>
+      <rect x="90" y="500" width="290" height="104" rx="20" fill="#e2e8f0"/>
+      <text x="235" y="571" fill="#334155">좋다</text>
+      <rect x="480" y="500" width="290" height="104" rx="20" fill="#fbcfe8"/>
+      <text x="625" y="571" fill="#831843">조타</text>
+    </g>
+    <g font-size="32" fill="#475569" text-anchor="start">
+      <text x="810" y="203">nasalization</text>
+      <text x="810" y="323">linking</text>
+      <text x="810" y="443">palatalization</text>
+      <text x="810" y="563">ㅎ aspiration</text>
+    </g>
+  </g>
+</svg>
