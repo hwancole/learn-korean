@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#eef5f1"/>
+  <g transform="translate(990 330)">
+    <ellipse cx="0" cy="-95" rx="60" ry="9" fill="#bcd9c9" opacity=".7"/>
+    <path d="M-30 -120 q-14 -26 0 -50 M10 -125 q-14 -26 0 -50 M50 -120 q-14 -26 0 -50" fill="none" stroke="#9cc3ae" stroke-width="7" stroke-linecap="round"/>
+    <path d="M-130 -80 H130 A130 130 0 0 1 -130 -80 Z" fill="#2f8f6a"/>
+    <path d="M-130 -80 H130" stroke="#1f6b4e" stroke-width="7" stroke-linecap="round"/>
+    <rect x="-64" y="40" width="128" height="16" rx="8" fill="#1f6b4e"/>
+    <g stroke="#7a5a3c" stroke-width="9" stroke-linecap="round">
+      <line x1="-150" y1="-150" x2="-40" y2="-95"/><line x1="-140" y1="-175" x2="-25" y2="-105"/>
+    </g>
+  </g>
+  <g font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif">
+    <g font-size="40" font-weight="700" fill="#1f5a44" opacity=".16">
+      <text x="80" y="110">아, 그렇네요</text><text x="820" y="590">당연하죠!</text>
+    </g>
+    <text x="90" y="285" font-size="92" font-weight="700" fill="#173f30">맛있<tspan fill="#2f8f6a">네요</tspan>!</text>
+    <text x="90" y="335" font-size="34" font-weight="500" fill="#3d6b58">Oh, it's delicious! (I just noticed)</text>
+    <text x="90" y="455" font-size="92" font-weight="700" fill="#173f30">맛있<tspan fill="#d0673a">죠</tspan>?</text>
+    <text x="90" y="505" font-size="34" font-weight="500" fill="#3d6b58">It's good, right? (you know it too)</text>
+    <text x="90" y="590" font-size="44" font-weight="700" fill="#173f30">-네요 vs -죠 in Korean</text>
+  </g>
+</svg>
