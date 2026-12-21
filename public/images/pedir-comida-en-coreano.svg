@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#fefce8"/>
+  <g font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif">
+    <g transform="translate(90 70)">
+      <rect width="400" height="490" rx="24" fill="#ffffff" stroke="#166534" stroke-width="8"/>
+      <text x="200" y="75" font-size="44" font-weight="700" fill="#166534" text-anchor="middle">메뉴</text>
+      <line x1="40" y1="100" x2="360" y2="100" stroke="#166534" stroke-width="4"/>
+      <g font-size="32" fill="#1e293b">
+        <text x="45" y="160">비빔밥</text><text x="355" y="160" text-anchor="end" fill="#64748b">하나</text>
+        <text x="45" y="225">김치찌개</text><text x="355" y="225" text-anchor="end" fill="#64748b">두 개</text>
+        <text x="45" y="290">삼겹살</text><text x="355" y="290" text-anchor="end" fill="#64748b">2인분</text>
+        <text x="45" y="355">냉면</text><text x="355" y="355" text-anchor="end" fill="#64748b">하나</text>
+        <text x="45" y="420">맥주</text><text x="355" y="420" text-anchor="end" fill="#64748b">한 병</text>
+      </g>
+    </g>
+    <g text-anchor="middle" fill="#14532d" font-weight="700">
+      <text x="840" y="170" font-size="96">여기요!</text>
+      <text x="840" y="270" font-size="64">이거 주세요</text>
+      <text x="840" y="350" font-size="52" fill="#b45309">계산해 주세요</text>
+      <text x="840" y="470" font-size="44" font-weight="600">Cómo pedir comida</text>
+      <text x="840" y="530" font-size="44" font-weight="600">en coreano</text>
+    </g>
+  </g>
+</svg>
