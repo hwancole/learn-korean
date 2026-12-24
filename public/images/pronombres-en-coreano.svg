@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#fff7ed"/>
+  <g font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" text-anchor="middle">
+    <g font-size="44" font-weight="700" fill="#c2410c" opacity=".16">
+      <text x="170" y="95">제가</text><text x="1030" y="95">저희</text>
+      <text x="170" y="590">그 사람</text><text x="1030" y="590">여러분</text>
+    </g>
+    <g fill="#ffedd5" stroke="#fdba74" stroke-width="3">
+      <rect x="105" y="150" width="210" height="230" rx="24"/>
+      <rect x="365" y="150" width="210" height="230" rx="24"/>
+      <rect x="625" y="150" width="210" height="230" rx="24"/>
+      <rect x="885" y="150" width="210" height="230" rx="24"/>
+    </g>
+    <g font-size="96" font-weight="700" fill="#7c2d12">
+      <text x="210" y="285">저</text><text x="470" y="285">나</text><text x="730" y="285">우리</text><text x="990" y="285">너</text>
+    </g>
+    <g font-size="28" font-weight="500" fill="#c2410c">
+      <text x="210" y="335">jeo · yo</text><text x="470" y="335">na · yo</text><text x="730" y="335">uri · nosotros</text><text x="990" y="335">neo · tú</text>
+    </g>
+    <g font-size="22" fill="#9a3412">
+      <text x="210" y="185">cortés</text><text x="470" y="185">informal</text><text x="730" y="185">todos</text><text x="990" y="185">informal</text>
+    </g>
+    <text x="600" y="490" font-size="52" font-weight="700" fill="#7c2d12">Pronombres en coreano</text>
+  </g>
+</svg>
