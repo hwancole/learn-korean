@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#f3f7f1"/>
+  <!-- three apples -->
+  <g transform="translate(850 120)">
+    <g id="apple">
+      <circle cx="0" cy="10" r="34" fill="#d9483b"/>
+      <path d="M0 -22 q4 -16 12 -22" stroke="#6b4a2b" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <path d="M6 -26 q18 -14 30 -4 q-14 12 -30 4z" fill="#4f9a4a"/>
+    </g>
+    <use href="#apple" x="85"/>
+    <use href="#apple" x="170"/>
+  </g>
+  <!-- two cups -->
+  <g transform="translate(870 300)" fill="#7a5233">
+    <g id="cup">
+      <path d="M-30 -30 h60 l-7 66 h-46z"/>
+      <rect x="-34" y="-40" width="68" height="12" rx="4" fill="#5b3c25"/>
+      <path d="M-14 -55 q8 -12 0 -24 M6 -55 q8 -12 0 -24" stroke="#b9a48f" stroke-width="5" fill="none" stroke-linecap="round"/>
+    </g>
+    <use href="#cup" x="110"/>
+  </g>
+  <!-- one cat -->
+  <g transform="translate(925 480)" fill="#3e4a5c">
+    <ellipse cx="0" cy="40" rx="62" ry="44"/>
+    <circle cx="0" cy="-22" r="40"/>
+    <path d="M-36 -40 l6 -40 l26 26z M36 -40 l-6 -40 l-26 26z"/>
+    <path d="M58 60 q50 0 44 -50" stroke="#3e4a5c" stroke-width="14" fill="none" stroke-linecap="round"/>
+    <circle cx="-14" cy="-24" r="5" fill="#f3f7f1"/><circle cx="14" cy="-24" r="5" fill="#f3f7f1"/>
+  </g>
+  <g font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif">
+    <g font-size="40" font-weight="700" fill="#2f5d3a" opacity=".14">
+      <text x="80" y="95">표 두 장 · 책 세 권 · 차 한 대</text>
+    </g>
+    <text x="90" y="215" font-size="80" font-weight="700" fill="#1f3326">사과 세 <tspan fill="#d9483b">개</tspan></text>
+    <text x="90" y="350" font-size="80" font-weight="700" fill="#1f3326">커피 두 <tspan fill="#7a5233">잔</tspan></text>
+    <text x="90" y="485" font-size="80" font-weight="700" fill="#1f3326">고양이 한 <tspan fill="#3e4a5c">마리</tspan></text>
+    <text x="90" y="585" font-size="44" font-weight="700" fill="#2f5d3a">Korean counters</text>
+  </g>
+</svg>
