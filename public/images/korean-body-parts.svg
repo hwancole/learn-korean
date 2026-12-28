@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#eef6f3"/>
+  <g font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif">
+    <!-- figure -->
+    <g fill="#2f7d6d">
+      <circle cx="330" cy="125" r="62"/>
+      <rect x="270" y="200" width="120" height="190" rx="40"/>
+      <rect x="205" y="210" width="44" height="160" rx="22" transform="rotate(14 227 210)"/>
+      <rect x="411" y="210" width="44" height="160" rx="22" transform="rotate(-14 433 210)"/>
+      <rect x="278" y="370" width="46" height="185" rx="23"/>
+      <rect x="336" y="370" width="46" height="185" rx="23"/>
+      <ellipse cx="290" cy="562" rx="40" ry="16"/>
+      <ellipse cx="370" cy="562" rx="40" ry="16"/>
+      <circle cx="178" cy="370" r="22"/>
+      <circle cx="482" cy="370" r="22"/>
+    </g>
+    <circle cx="308" cy="118" r="7" fill="#eef6f3"/>
+    <circle cx="352" cy="118" r="7" fill="#eef6f3"/>
+    <g stroke="#9cc5ba" stroke-width="3">
+      <line x1="392" y1="95" x2="470" y2="70"/>
+      <line x1="360" y1="118" x2="470" y2="150"/>
+      <line x1="500" y1="370" x2="560" y2="370"/>
+      <line x1="390" y1="300" x2="560" y2="270"/>
+      <line x1="160" y1="470" x2="285" y2="470"/>
+      <line x1="140" y1="562" x2="250" y2="562"/>
+    </g>
+    <g font-size="34" font-weight="700" fill="#1f3d36">
+      <text x="478" y="80">머리 <tspan font-size="22" fill="#5a7d74">head</tspan></text>
+      <text x="478" y="160">눈 <tspan font-size="22" fill="#5a7d74">eye</tspan></text>
+      <text x="568" y="280">배 <tspan font-size="22" fill="#5a7d74">belly</tspan></text>
+      <text x="568" y="382">손 <tspan font-size="22" fill="#5a7d74">hand</tspan></text>
+      <text x="40" y="482">다리 <tspan font-size="22" fill="#5a7d74">leg</tspan></text>
+      <text x="40" y="574">발 <tspan font-size="22" fill="#5a7d74">foot</tspan></text>
+    </g>
+    <!-- speech bubble -->
+    <g transform="translate(760 140)">
+      <path d="M30 0 h330 a30 30 0 0 1 30 30 v150 a30 30 0 0 1 -30 30 h-240 l-70 55 l12 -55 h-32 a30 30 0 0 1 -30 -30 v-150 a30 30 0 0 1 30 -30z" fill="#e0574f"/>
+      <text x="195" y="95" text-anchor="middle" font-size="54" font-weight="700" fill="#ffffff">머리가</text>
+      <text x="195" y="165" text-anchor="middle" font-size="54" font-weight="700" fill="#ffffff">아파요</text>
+    </g>
+    <text x="780" y="470" font-size="26" fill="#5a7d74">meoriga apayo</text>
+    <text x="780" y="505" font-size="26" fill="#5a7d74">"My head hurts."</text>
+    <text x="700" y="590" font-size="40" font-weight="700" fill="#1f3d36">Body parts in Korean</text>
+  </g>
+</svg>
