@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#fbf3ec"/>
+  <g font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif">
+    <text x="600" y="105" text-anchor="middle" font-size="60" font-weight="700" fill="#3a2a22">이거 얼마예요?</text>
+    <text x="600" y="152" text-anchor="middle" font-size="28" fill="#7a6355">Igeo eolmayeyo? · How much is this?</text>
+    <!-- shopping bag -->
+    <g transform="translate(330 360)">
+      <path d="M-60 -70 C-60 -130 60 -130 60 -70" fill="none" stroke="#a5523a" stroke-width="12" stroke-linecap="round"/>
+      <rect x="-120" y="-80" width="240" height="230" rx="18" fill="#d9734f"/>
+      <rect x="-120" y="-80" width="240" height="36" rx="18" fill="#c4613f"/>
+      <text x="0" y="60" text-anchor="middle" font-size="44" font-weight="700" fill="#fff">쇼핑</text>
+    </g>
+    <!-- price tag -->
+    <g transform="translate(820 360) rotate(-8)">
+      <path d="M-200 -90 L150 -90 L215 0 L150 90 L-200 90 Z" fill="#fff" stroke="#3a2a22" stroke-width="6" stroke-linejoin="round"/>
+      <circle cx="160" cy="0" r="14" fill="#fbf3ec" stroke="#3a2a22" stroke-width="5"/>
+      <text x="-25" y="-10" text-anchor="middle" font-size="62" font-weight="700" fill="#c4613f">만 오천 원</text>
+      <text x="-20" y="50" text-anchor="middle" font-size="25" fill="#7a6355">man ocheon won · ₩15,000</text>
+    </g>
+    <text x="600" y="590" text-anchor="middle" font-size="28" font-weight="700" fill="#a5523a">Shopping in Korean</text>
+  </g>
+</svg>
