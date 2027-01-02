@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#f0fdf4"/>
+  <g font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" text-anchor="middle">
+    <g font-size="40" font-weight="700" fill="#15803d" opacity=".14">
+      <text x="190" y="80">그렇지만</text><text x="1010" y="80">근데</text>
+      <text x="200" y="600">그러나</text><text x="1000" y="600">아니라</text>
+    </g>
+    <g fill="#ffffff" stroke="#bbf7d0" stroke-width="3">
+      <rect x="70" y="130" width="330" height="290" rx="24"/>
+      <rect x="435" y="130" width="330" height="290" rx="24"/>
+      <rect x="800" y="130" width="330" height="290" rx="24"/>
+    </g>
+    <g font-size="58" font-weight="700" fill="#14532d">
+      <text x="235" y="225">-지만</text><text x="600" y="225">하지만</text><text x="965" y="225">-는데</text>
+    </g>
+    <g font-size="28" font-weight="500" fill="#16a34a">
+      <text x="235" y="270">pero, aunque</text><text x="600" y="270">Pero... (frase nueva)</text><text x="965" y="270">pero (suave)</text>
+    </g>
+    <g font-size="34" font-weight="700" fill="#166534">
+      <text x="235" y="345">비싸지만 맛있어요</text><text x="600" y="345">하지만 좀 멀어요</text><text x="965" y="345">비싼데 맛있어요</text>
+    </g>
+    <g font-size="22" fill="#15803d">
+      <text x="235" y="385">es caro, pero está rico</text><text x="600" y="385">pero está un poco lejos</text><text x="965" y="385">es caro, pero está rico</text>
+    </g>
+    <text x="600" y="515" font-size="50" font-weight="700" fill="#14532d">"Pero" en coreano</text>
+  </g>
+</svg>
